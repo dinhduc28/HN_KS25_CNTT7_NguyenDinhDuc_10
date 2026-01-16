@@ -1,0 +1,120 @@
+{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+         background-color: #ffefe8;
+            color: #333;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        header {
+            background-color: #d02d2d;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+        }
+
+        header h1 {
+            font-size: 2.4em;
+            margin-bottom: 8px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 1.2em;
+            font-weight: bold;
+            position: relative;
+            transition: all 0.2s;
+        }
+        
+        nav a:hover {
+            color: #ffeb3b;
+            transform: scale(1.1);
+        }
+
+        nav a::before {
+            content: attr(data-icon);
+            margin-right: 8px;
+            font-size: 1.4em;
+        }
+        .hero {
+}
+.section-icon {
+}
+.none {
+    position: sticky;
+    top: 90px;
+    background: #fffde7;
+    border-left: 6px solid #fbc02d;
+    padding: 18px;
+    margin: 30px 0;
+    font-weight: bold;
+    font-size: 1.3em;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1)
+}
+
+.table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+        }
+
+        th,
+        td {
+            border: 1px solid #ef9a9a;
+            padding: 14px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #ef5350;
+            color: white;
+        }
+
+        tr:hover {
+            background-color: #ffebee;
+            transition: background-color 0.3s;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #424242;
+            color: white;
+            margin-top: 60px;
+        }
+
+        footer a {
+            color: #ffeb3b;
+            text-decoration: none;
+        }
+
+        .section-icon {
+            font-size: 45px;
+            margin-right: 12px;
+        }
+        img.hero {
+            width: 80%;
+            max-width: 500px;
+            display: block;
+            margin: 30px auto;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            transition: transform 0.4s ease;
+        }
+
+        img.hero:hover {
+            transform: scale(1.04);
+        }
